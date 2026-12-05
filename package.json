@@ -1,0 +1,1 @@
+{"name":"academy-bookshop-demo","version":"1.0.0","private":true,"scripts":{"dev":"next dev --webpack","build":"next build --webpack","start":"next dev --webpack"},"dependencies":{"next":"16.3.0","react":"19.2.8","react-dom":"19.2.8","qrcode":"1.5.0"}}
